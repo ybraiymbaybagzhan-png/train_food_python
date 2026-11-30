@@ -260,34 +260,36 @@
                 <h2 class="main-title" data-i18n="contacts_title">Байланыс & Қолдау / Контакты и поддержка</h2>
             </div>
             <div class="contacts-grid">
-                <div class="contact-card">
+                <a class="contact-card" href="tel:+77018883945">
                     <div class="contact-icon-box">📞</div>
                     <div class="contact-info">
                         <strong data-i18n="cnt_phone">Телефон</strong>
-                        <span>+7 (7172) 00-00-00</span>
+                        <span>+7 701 888 3945</span>
                     </div>
-                </div>
-                <div class="contact-card">
+                </a>
+                <a class="contact-card contact-card-wa" href="https://wa.me/77018883945" target="_blank" rel="noopener">
                     <div class="contact-icon-box">💬</div>
                     <div class="contact-info">
                         <strong data-i18n="cnt_whatsapp">WhatsApp</strong>
-                        <span>+7 (777) 000-00-00</span>
+                        <span>+7 701 888 3945</span>
+                        <span class="contact-qr-hint" data-i18n="cnt_scan">QR-ды сканерлеңіз</span>
                     </div>
-                </div>
-                <div class="contact-card">
+                    <img class="contact-qr" src="/static/assets/qr_whatsapp.svg" alt="WhatsApp QR" width="96" height="96">
+                </a>
+                <a class="contact-card" href="mailto:Aliyatab8@gmail.com">
                     <div class="contact-icon-box">✉️</div>
                     <div class="contact-info">
                         <strong data-i18n="cnt_email">Email</strong>
-                        <span>support@darres.kz</span>
+                        <span>Aliyatab8@gmail.com</span>
                     </div>
-                </div>
-                <div class="contact-card">
+                </a>
+                <a class="contact-card" href="https://www.instagram.com/vagon.restaurant" target="_blank" rel="noopener">
                     <div class="contact-icon-box">📸</div>
                     <div class="contact-info">
                         <strong data-i18n="cnt_instagram">Instagram</strong>
-                        <span>@dar_res_group</span>
+                        <span>@vagon.restaurant</span>
                     </div>
-                </div>
+                </a>
             </div>
         </div>
     </section>
@@ -539,6 +541,7 @@ const TRANSLATIONS = {
         cnt_whatsapp: "WhatsApp",
         cnt_email: "Email",
         cnt_instagram: "Instagram",
+        cnt_scan: "QR-ды сканерлеңіз",
         my_order_title: "Менің тапсырысым",
         find_order_label: "Тапсырыс нөмірі немесе коды бойынша іздеу:",
         btn_find: "Іздеу",
@@ -614,6 +617,7 @@ const TRANSLATIONS = {
         cnt_whatsapp: "WhatsApp",
         cnt_email: "Email",
         cnt_instagram: "Instagram",
+        cnt_scan: "Сканируйте QR-код",
         my_order_title: "Мой заказ",
         find_order_label: "Поиск заказа по номеру или коду:",
         btn_find: "Найти",
@@ -689,6 +693,7 @@ const TRANSLATIONS = {
         cnt_whatsapp: "WhatsApp",
         cnt_email: "Email",
         cnt_instagram: "Instagram",
+        cnt_scan: "Scan the QR code",
         my_order_title: "My Order",
         find_order_label: "Find order by number or code:",
         btn_find: "Find",

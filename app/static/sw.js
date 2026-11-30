@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dar-res-cache-v7';
+const CACHE_NAME = 'dar-res-cache-v8';
 
 // Жолаушы беттері — желі жоқ кезде кэштен ашылады (қызметкер беттері кэштелмейді)
 const OFFLINE_PAGES = ['/', '/menu', '/cart', '/checkout', '/about', '/lunchboxes'];

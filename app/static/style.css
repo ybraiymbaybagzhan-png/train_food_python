@@ -222,7 +222,7 @@ button, input, select, textarea {
 }
 
 .brand-logo-img {
-  height: 48px;
+  height: 60px;
   width: auto;
   object-fit: contain;
 }
@@ -2491,6 +2491,10 @@ input:checked + .slider:before {
     --header-height: 64px;
   }
 
+  .brand-logo-img {
+    height: 52px;
+  }
+
   .cart-label {
     display: none;
   }
@@ -2723,6 +2727,15 @@ input:checked + .slider:before {
   font-size: 0.88rem;
   color: var(--color-warm-gray);
 }
+
+a.contact-card { text-decoration: none; color: inherit; transition: box-shadow .2s, transform .2s; }
+a.contact-card:hover { box-shadow: var(--shadow-md, 0 6px 18px rgba(28,49,85,.15)); transform: translateY(-2px); }
+.contact-info span { display: block; }
+.contact-card-wa { grid-column: span 2; }
+.contact-card-wa .contact-info { flex: 1; min-width: 0; }
+.contact-qr { width: 96px; height: 96px; flex: none; margin-left: auto; padding: 6px; background: #fff; border: 1px solid var(--color-border-light); border-radius: 12px; box-sizing: content-box; }
+.contact-qr-hint { margin-top: 4px; font-size: 0.78rem !important; font-weight: 600; }
+@media (max-width: 560px) { .contact-card-wa { grid-column: auto; } .contact-qr { width: 84px; height: 84px; } }
 
 /* ==========================================================================
    MY ORDER TRACKING MODAL
