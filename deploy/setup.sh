@@ -148,6 +148,10 @@ server {
 NGINXEOF
   sed -i "s/__SERVER_NAME__/${DOMAIN:-_}/" /etc/nginx/sites-available/dar-res
 fi
+# Файл бұрын доменсіз жасалған болса да, DOMAIN берілгенде server_name жаңартылады
+if [[ -n "$DOMAIN" ]]; then
+  sed -i -E "s/^([[:space:]]*)server_name .*;/\\1server_name ${DOMAIN} www.${DOMAIN};/" /etc/nginx/sites-available/dar-res
+fi
 ln -sf /etc/nginx/sites-available/dar-res /etc/nginx/sites-enabled/dar-res
 rm -f /etc/nginx/sites-enabled/default
 nginx -t
